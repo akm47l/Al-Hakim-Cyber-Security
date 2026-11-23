@@ -6,7 +6,7 @@
     "source_type": "official_website",
     "url": "https://www.kali.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.kali.org/"
@@ -18,7 +18,7 @@
     "source_type": "repository",
     "url": "https://gitlab.com/kalilinux",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gitlab.com/kalilinux"
@@ -30,7 +30,7 @@
     "source_type": "documentation",
     "url": "https://www.kali.org/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.kali.org/docs/"
@@ -42,7 +42,7 @@
     "source_type": "download",
     "url": "https://www.kali.org/get-kali/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.kali.org/get-kali/"
@@ -54,7 +54,7 @@
     "source_type": "official_website",
     "url": "https://parrotsec.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://parrotsec.org/"
@@ -66,7 +66,7 @@
     "source_type": "repository",
     "url": "https://github.com/ParrotSec",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/ParrotSec"
@@ -78,7 +78,7 @@
     "source_type": "documentation",
     "url": "https://parrotsec.org/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://parrotsec.org/docs/"
@@ -90,7 +90,7 @@
     "source_type": "download",
     "url": "https://parrotsec.org/download/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://parrotsec.org/download/"
@@ -102,10 +102,10 @@
     "source_type": "official_website",
     "url": "https://blackarch.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
-    "final_url": "https://blackarch.org/"
+    "final_url": "https://www.blackarch.org/"
   },
   {
     "source_id": "blackarch-linux-repository",
@@ -114,7 +114,7 @@
     "source_type": "repository",
     "url": "https://github.com/BlackArch",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/BlackArch"
@@ -126,10 +126,10 @@
     "source_type": "documentation",
     "url": "https://blackarch.org/guide.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
-    "final_url": "https://blackarch.org/guide.html"
+    "final_url": "https://www.blackarch.org/guide.html"
   },
   {
     "source_id": "blackarch-linux-download",
@@ -138,10 +138,10 @@
     "source_type": "download",
     "url": "https://blackarch.org/download.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
-    "final_url": "https://blackarch.org/download.html"
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 404,
+    "last_check_status": "http_error",
+    "final_url": "https://www.blackarch.org/download.html"
   },
   {
     "source_id": "security-onion-official_website",
@@ -150,7 +150,7 @@
     "source_type": "official_website",
     "url": "https://securityonionsolutions.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://securityonionsolutions.com/"
@@ -162,7 +162,7 @@
     "source_type": "repository",
     "url": "https://github.com/Security-Onion-Solutions/securityonion",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/Security-Onion-Solutions/securityonion"
@@ -174,7 +174,7 @@
     "source_type": "documentation",
     "url": "https://docs.securityonion.net/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.securityonion.net/"
@@ -186,7 +186,7 @@
     "source_type": "download",
     "url": "https://securityonionsolutions.com/software/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://securityonionsolutions.com/software/"
@@ -198,7 +198,7 @@
     "source_type": "official_website",
     "url": "https://remnux.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://remnux.org/"
@@ -210,7 +210,7 @@
     "source_type": "repository",
     "url": "https://github.com/REMnux",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/REMnux"
@@ -222,7 +222,7 @@
     "source_type": "documentation",
     "url": "https://docs.remnux.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.remnux.org/"
@@ -234,7 +234,7 @@
     "source_type": "download",
     "url": "https://remnux.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://remnux.org/"
@@ -246,7 +246,7 @@
     "source_type": "official_website",
     "url": "https://www.wireshark.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.wireshark.org/"
@@ -258,7 +258,7 @@
     "source_type": "repository",
     "url": "https://github.com/wireshark/wireshark",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/wireshark/wireshark"
@@ -270,7 +270,7 @@
     "source_type": "documentation",
     "url": "https://www.wireshark.org/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.wireshark.org/docs/"
@@ -282,7 +282,7 @@
     "source_type": "download",
     "url": "https://www.wireshark.org/download.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.wireshark.org/download.html"
@@ -294,7 +294,7 @@
     "source_type": "official_website",
     "url": "https://nmap.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://nmap.org/"
@@ -306,7 +306,7 @@
     "source_type": "repository",
     "url": "https://github.com/nmap/nmap",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/nmap/nmap"
@@ -318,7 +318,7 @@
     "source_type": "documentation",
     "url": "https://nmap.org/book/man.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://nmap.org/book/man.html"
@@ -330,7 +330,7 @@
     "source_type": "download",
     "url": "https://nmap.org/download.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://nmap.org/download.html"
@@ -342,7 +342,7 @@
     "source_type": "official_website",
     "url": "https://zeek.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://zeek.org/"
@@ -354,7 +354,7 @@
     "source_type": "repository",
     "url": "https://github.com/zeek/zeek",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/zeek/zeek"
@@ -366,7 +366,7 @@
     "source_type": "documentation",
     "url": "https://docs.zeek.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.zeek.org/en/current/"
@@ -378,7 +378,7 @@
     "source_type": "download",
     "url": "https://zeek.org/get-zeek/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://zeek.org/get-zeek/"
@@ -390,7 +390,7 @@
     "source_type": "official_website",
     "url": "https://oisf.net/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://oisf.net/"
@@ -402,7 +402,7 @@
     "source_type": "repository",
     "url": "https://github.com/OISF/suricata",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/OISF/suricata"
@@ -414,7 +414,7 @@
     "source_type": "documentation",
     "url": "https://docs.suricata.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.suricata.io/en/suricata-8.0.8/"
@@ -426,7 +426,7 @@
     "source_type": "download",
     "url": "https://github.com/OISF/suricata/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/OISF/suricata/releases"
@@ -438,7 +438,7 @@
     "source_type": "official_website",
     "url": "https://www.zaproxy.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.zaproxy.org/"
@@ -450,7 +450,7 @@
     "source_type": "repository",
     "url": "https://github.com/zaproxy/zaproxy",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/zaproxy/zaproxy"
@@ -462,7 +462,7 @@
     "source_type": "documentation",
     "url": "https://www.zaproxy.org/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.zaproxy.org/docs/"
@@ -474,7 +474,7 @@
     "source_type": "download",
     "url": "https://www.zaproxy.org/download/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.zaproxy.org/download/"
@@ -486,7 +486,7 @@
     "source_type": "official_website",
     "url": "https://portswigger.net/burp",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://portswigger.net/burp"
@@ -498,7 +498,7 @@
     "source_type": "documentation",
     "url": "https://portswigger.net/burp/documentation",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://portswigger.net/burp/documentation"
@@ -510,7 +510,7 @@
     "source_type": "download",
     "url": "https://portswigger.net/burp/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://portswigger.net/burp/releases"
@@ -522,7 +522,7 @@
     "source_type": "official_website",
     "url": "https://cirt.net/Nikto2",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "http://cirt.net/nikto/"
@@ -534,7 +534,7 @@
     "source_type": "repository",
     "url": "https://github.com/sullo/nikto",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sullo/nikto"
@@ -546,7 +546,7 @@
     "source_type": "documentation",
     "url": "https://github.com/sullo/nikto/wiki",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sullo/nikto/wiki"
@@ -558,7 +558,7 @@
     "source_type": "download",
     "url": "https://github.com/sullo/nikto",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sullo/nikto"
@@ -570,7 +570,7 @@
     "source_type": "official_website",
     "url": "https://projectdiscovery.io/nuclei",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://projectdiscovery.io/nuclei"
@@ -582,7 +582,7 @@
     "source_type": "repository",
     "url": "https://github.com/projectdiscovery/nuclei",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/projectdiscovery/nuclei"
@@ -594,7 +594,7 @@
     "source_type": "documentation",
     "url": "https://docs.projectdiscovery.io/tools/nuclei/overview",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.projectdiscovery.io/opensource/nuclei/overview"
@@ -606,7 +606,7 @@
     "source_type": "download",
     "url": "https://github.com/projectdiscovery/nuclei/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/projectdiscovery/nuclei/releases"
@@ -618,7 +618,7 @@
     "source_type": "official_website",
     "url": "https://owasp.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://owasp.org/"
@@ -630,7 +630,7 @@
     "source_type": "documentation",
     "url": "https://owasp.org/www-project-top-ten/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://owasp.org/projects/top-ten"
@@ -642,7 +642,7 @@
     "source_type": "official_website",
     "url": "https://www.metasploit.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.metasploit.com/"
@@ -654,7 +654,7 @@
     "source_type": "repository",
     "url": "https://github.com/rapid7/metasploit-framework",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/rapid7/metasploit-framework"
@@ -666,7 +666,7 @@
     "source_type": "documentation",
     "url": "https://docs.metasploit.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.metasploit.com/"
@@ -678,7 +678,7 @@
     "source_type": "download",
     "url": "https://github.com/rapid7/metasploit-framework/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/rapid7/metasploit-framework/releases"
@@ -690,7 +690,7 @@
     "source_type": "official_website",
     "url": "https://greenbone.github.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://greenbone.github.io/"
@@ -702,7 +702,7 @@
     "source_type": "repository",
     "url": "https://github.com/greenbone/openvas-scanner",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/greenbone/openvas-scanner"
@@ -714,7 +714,7 @@
     "source_type": "documentation",
     "url": "https://greenbone.github.io/docs/latest/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://greenbone.github.io/docs/latest/"
@@ -726,7 +726,7 @@
     "source_type": "download",
     "url": "https://greenbone.github.io/docs/latest/22.4/source-build/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://greenbone.github.io/docs/latest/22.4/source-build/"
@@ -738,7 +738,7 @@
     "source_type": "official_website",
     "url": "https://www.tenable.com/products/nessus",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.tenable.com/products/nessus"
@@ -750,7 +750,7 @@
     "source_type": "documentation",
     "url": "https://docs.tenable.com/nessus/Content/GettingStarted.htm",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.tenable.com/nessus/Content/GettingStarted.htm"
@@ -762,7 +762,7 @@
     "source_type": "download",
     "url": "https://www.tenable.com/downloads/nessus",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.tenable.com/downloads/nessus?loginAttempted=true"
@@ -774,9 +774,9 @@
     "source_type": "official_website",
     "url": "https://www.exploit-db.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 502,
+    "last_check_status": "http_error",
     "final_url": "https://www.exploit-db.com/"
   },
   {
@@ -786,7 +786,7 @@
     "source_type": "repository",
     "url": "https://gitlab.com/exploit-database/exploitdb",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gitlab.com/exploit-database/exploitdb"
@@ -798,9 +798,9 @@
     "source_type": "documentation",
     "url": "https://www.exploit-db.com/searchsploit",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 502,
+    "last_check_status": "http_error",
     "final_url": "https://www.exploit-db.com/searchsploit"
   },
   {
@@ -810,9 +810,9 @@
     "source_type": "official_website",
     "url": "https://www.exploit-db.com/searchsploit",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 502,
+    "last_check_status": "http_error",
     "final_url": "https://www.exploit-db.com/searchsploit"
   },
   {
@@ -822,7 +822,7 @@
     "source_type": "repository",
     "url": "https://gitlab.com/exploit-database/exploitdb",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gitlab.com/exploit-database/exploitdb"
@@ -834,9 +834,9 @@
     "source_type": "documentation",
     "url": "https://www.exploit-db.com/searchsploit",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 502,
+    "last_check_status": "http_error",
     "final_url": "https://www.exploit-db.com/searchsploit"
   },
   {
@@ -846,7 +846,7 @@
     "source_type": "official_website",
     "url": "https://www.maltego.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.maltego.com/"
@@ -858,7 +858,7 @@
     "source_type": "documentation",
     "url": "https://docs.maltego.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.maltego.com/en/support/home"
@@ -870,7 +870,7 @@
     "source_type": "download",
     "url": "https://www.maltego.com/downloads/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.maltego.com/downloads/"
@@ -882,7 +882,7 @@
     "source_type": "official_website",
     "url": "https://www.spiderfoot.net/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.intel471.com/"
@@ -894,7 +894,7 @@
     "source_type": "repository",
     "url": "https://github.com/smicallef/spiderfoot",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/smicallef/spiderfoot"
@@ -906,7 +906,7 @@
     "source_type": "documentation",
     "url": "https://github.com/smicallef/spiderfoot/wiki",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/smicallef/spiderfoot"
@@ -918,7 +918,7 @@
     "source_type": "download",
     "url": "https://github.com/smicallef/spiderfoot/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/smicallef/spiderfoot/releases"
@@ -930,7 +930,7 @@
     "source_type": "official_website",
     "url": "https://github.com/laramies/theHarvester",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/laramies/theHarvester"
@@ -942,7 +942,7 @@
     "source_type": "repository",
     "url": "https://github.com/laramies/theHarvester",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/laramies/theHarvester"
@@ -954,7 +954,7 @@
     "source_type": "documentation",
     "url": "https://github.com/laramies/theHarvester/wiki",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/laramies/theHarvester/wiki"
@@ -966,7 +966,7 @@
     "source_type": "official_website",
     "url": "https://owasp.org/www-project-amass/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://owasp.org/projects/amass"
@@ -978,7 +978,7 @@
     "source_type": "repository",
     "url": "https://github.com/owasp-amass/amass",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/owasp-amass/amass"
@@ -990,7 +990,7 @@
     "source_type": "documentation",
     "url": "https://github.com/owasp-amass/amass/wiki",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/owasp-amass/amass/wiki"
@@ -1002,7 +1002,7 @@
     "source_type": "official_website",
     "url": "https://osintframework.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://osintframework.com/"
@@ -1014,7 +1014,7 @@
     "source_type": "repository",
     "url": "https://github.com/lockfale/OSINT-Framework",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/lockfale/OSINT-Framework"
@@ -1026,7 +1026,7 @@
     "source_type": "documentation",
     "url": "https://github.com/lockfale/OSINT-Framework",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/lockfale/OSINT-Framework"
@@ -1038,7 +1038,7 @@
     "source_type": "official_website",
     "url": "https://www.autopsy.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.autopsy.com/"
@@ -1050,7 +1050,7 @@
     "source_type": "repository",
     "url": "https://github.com/sleuthkit/autopsy",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sleuthkit/autopsy"
@@ -1062,7 +1062,7 @@
     "source_type": "documentation",
     "url": "https://sleuthkit.org/autopsy/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://sleuthkit.org/autopsy/docs/"
@@ -1074,7 +1074,7 @@
     "source_type": "download",
     "url": "https://www.autopsy.com/download/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.autopsy.com/download/"
@@ -1086,7 +1086,7 @@
     "source_type": "official_website",
     "url": "https://volatilityfoundation.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://volatilityfoundation.org/"
@@ -1098,7 +1098,7 @@
     "source_type": "repository",
     "url": "https://github.com/volatilityfoundation/volatility3",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/volatilityfoundation/volatility3"
@@ -1110,7 +1110,7 @@
     "source_type": "documentation",
     "url": "https://volatility3.readthedocs.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://volatility3.readthedocs.io/en/stable/"
@@ -1122,7 +1122,7 @@
     "source_type": "download",
     "url": "https://github.com/volatilityfoundation/volatility3/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/volatilityfoundation/volatility3/releases"
@@ -1134,7 +1134,7 @@
     "source_type": "official_website",
     "url": "https://www.sleuthkit.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.sleuthkit.org/"
@@ -1146,7 +1146,7 @@
     "source_type": "repository",
     "url": "https://github.com/sleuthkit/sleuthkit",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sleuthkit/sleuthkit"
@@ -1158,7 +1158,7 @@
     "source_type": "documentation",
     "url": "https://www.sleuthkit.org/sleuthkit/docs.php",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.sleuthkit.org/sleuthkit/docs.php"
@@ -1170,7 +1170,7 @@
     "source_type": "download",
     "url": "https://github.com/sleuthkit/sleuthkit/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/sleuthkit/sleuthkit/releases"
@@ -1182,7 +1182,7 @@
     "source_type": "official_website",
     "url": "https://docs.velociraptor.app/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.velociraptor.app/"
@@ -1194,7 +1194,7 @@
     "source_type": "repository",
     "url": "https://github.com/Velocidex/velociraptor",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/Velocidex/velociraptor"
@@ -1206,7 +1206,7 @@
     "source_type": "documentation",
     "url": "https://docs.velociraptor.app/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.velociraptor.app/"
@@ -1218,7 +1218,7 @@
     "source_type": "download",
     "url": "https://github.com/Velocidex/velociraptor/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/Velocidex/velociraptor/releases"
@@ -1230,7 +1230,7 @@
     "source_type": "official_website",
     "url": "https://virustotal.github.io/yara/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://virustotal.github.io/yara/"
@@ -1242,7 +1242,7 @@
     "source_type": "repository",
     "url": "https://github.com/VirusTotal/yara",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/VirusTotal/yara"
@@ -1254,7 +1254,7 @@
     "source_type": "documentation",
     "url": "https://yara.readthedocs.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://yara.readthedocs.io/en/latest/"
@@ -1266,7 +1266,7 @@
     "source_type": "download",
     "url": "https://github.com/VirusTotal/yara/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/VirusTotal/yara/releases"
@@ -1278,7 +1278,7 @@
     "source_type": "official_website",
     "url": "https://ghidra-sre.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/NationalSecurityAgency/ghidra"
@@ -1290,7 +1290,7 @@
     "source_type": "repository",
     "url": "https://github.com/NationalSecurityAgency/ghidra",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/NationalSecurityAgency/ghidra"
@@ -1302,7 +1302,7 @@
     "source_type": "documentation",
     "url": "https://github.com/NationalSecurityAgency/ghidra/blob/master/GhidraDocs/GettingStarted.md",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/NationalSecurityAgency/ghidra/blob/master/GhidraDocs/GettingStarted.md"
@@ -1314,7 +1314,7 @@
     "source_type": "download",
     "url": "https://github.com/NationalSecurityAgency/ghidra/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/NationalSecurityAgency/ghidra/releases"
@@ -1326,7 +1326,7 @@
     "source_type": "official_website",
     "url": "https://capev2.readthedocs.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://capev2.readthedocs.io/en/latest/"
@@ -1338,7 +1338,7 @@
     "source_type": "repository",
     "url": "https://github.com/kevoreilly/CAPEv2",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/kevoreilly/CAPEv2"
@@ -1350,7 +1350,7 @@
     "source_type": "documentation",
     "url": "https://capev2.readthedocs.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://capev2.readthedocs.io/en/latest/"
@@ -1362,7 +1362,7 @@
     "source_type": "download",
     "url": "https://github.com/kevoreilly/CAPEv2/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/kevoreilly/CAPEv2/releases"
@@ -1374,7 +1374,7 @@
     "source_type": "official_website",
     "url": "https://cuckoosandbox.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://cuckoosandbox.org/"
@@ -1386,7 +1386,7 @@
     "source_type": "repository",
     "url": "https://github.com/cuckoosandbox/cuckoo",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/cuckoosandbox/cuckoo"
@@ -1398,7 +1398,7 @@
     "source_type": "documentation",
     "url": "https://cuckoo.readthedocs.io/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://cuckoo.readthedocs.io/en/latest/"
@@ -1410,7 +1410,7 @@
     "source_type": "download",
     "url": "https://github.com/cuckoosandbox/cuckoo/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/cuckoosandbox/cuckoo/releases"
@@ -1422,7 +1422,7 @@
     "source_type": "official_website",
     "url": "https://www.virustotal.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.virustotal.com:443/gui/"
@@ -1434,7 +1434,7 @@
     "source_type": "documentation",
     "url": "https://docs.virustotal.com/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.virustotal.com/"
@@ -1446,7 +1446,7 @@
     "source_type": "download",
     "url": "https://www.virustotal.com/gui/join-us",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.virustotal.com/gui/join-us"
@@ -1458,7 +1458,7 @@
     "source_type": "official_website",
     "url": "https://www.openssl.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.openssl.org/"
@@ -1470,7 +1470,7 @@
     "source_type": "repository",
     "url": "https://github.com/openssl/openssl",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/openssl/openssl"
@@ -1482,7 +1482,7 @@
     "source_type": "documentation",
     "url": "https://docs.openssl.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://docs.openssl.org/"
@@ -1494,7 +1494,7 @@
     "source_type": "download",
     "url": "https://www.openssl.org/source/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://openssl-library.org:443/source/"
@@ -1506,7 +1506,7 @@
     "source_type": "official_website",
     "url": "https://gnupg.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gnupg.org/"
@@ -1518,7 +1518,7 @@
     "source_type": "repository",
     "url": "https://github.com/gpg/gnupg",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/gpg/gnupg"
@@ -1530,7 +1530,7 @@
     "source_type": "documentation",
     "url": "https://gnupg.org/documentation/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gnupg.org/documentation/"
@@ -1542,7 +1542,7 @@
     "source_type": "download",
     "url": "https://gnupg.org/download/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://gnupg.org/download/"
@@ -1554,7 +1554,7 @@
     "source_type": "official_website",
     "url": "https://www.veracrypt.fr/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://veracrypt.io//"
@@ -1566,7 +1566,7 @@
     "source_type": "repository",
     "url": "https://github.com/veracrypt/VeraCrypt",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/veracrypt/VeraCrypt"
@@ -1578,7 +1578,7 @@
     "source_type": "documentation",
     "url": "https://www.veracrypt.fr/en/Documentation.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://veracrypt.io//en/Documentation.html"
@@ -1590,7 +1590,7 @@
     "source_type": "download",
     "url": "https://www.veracrypt.fr/en/Downloads.html",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://veracrypt.io//en/Downloads.html"
@@ -1602,7 +1602,7 @@
     "source_type": "official_website",
     "url": "https://keepassxc.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://keepassxc.org/"
@@ -1614,7 +1614,7 @@
     "source_type": "repository",
     "url": "https://github.com/keepassxreboot/keepassxc",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/keepassxreboot/keepassxc"
@@ -1626,7 +1626,7 @@
     "source_type": "documentation",
     "url": "https://keepassxc.org/docs/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://keepassxc.org/docs/"
@@ -1638,7 +1638,7 @@
     "source_type": "download",
     "url": "https://keepassxc.org/download/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://keepassxc.org/download/"
@@ -1650,7 +1650,7 @@
     "source_type": "official_website",
     "url": "https://cisofy.com/lynis/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://cisofy.com/lynis/"
@@ -1662,7 +1662,7 @@
     "source_type": "repository",
     "url": "https://github.com/CISOfy/lynis",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/CISOfy/lynis"
@@ -1674,7 +1674,7 @@
     "source_type": "documentation",
     "url": "https://cisofy.com/documentation/lynis/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://cisofy.com/documentation/lynis/"
@@ -1686,7 +1686,7 @@
     "source_type": "download",
     "url": "https://github.com/CISOfy/lynis/releases",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/CISOfy/lynis/releases"
@@ -1698,7 +1698,7 @@
     "source_type": "official_website",
     "url": "https://attack.mitre.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://attack.mitre.org/"
@@ -1710,7 +1710,7 @@
     "source_type": "repository",
     "url": "https://github.com/mitre-attack/attack-stix-data",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/mitre-attack/attack-stix-data"
@@ -1722,7 +1722,7 @@
     "source_type": "documentation",
     "url": "https://attack.mitre.org/resources/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://attack.mitre.org/resources/"
@@ -1734,7 +1734,7 @@
     "source_type": "download",
     "url": "https://attack.mitre.org/resources/attack-data-and-tools/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://attack.mitre.org/resources/attack-data-and-tools/"
@@ -1746,7 +1746,7 @@
     "source_type": "official_website",
     "url": "https://www.nist.gov/cybersecurity",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.nist.gov/cybersecurity-and-privacy"
@@ -1758,7 +1758,7 @@
     "source_type": "repository",
     "url": "https://github.com/usnistgov",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/usnistgov"
@@ -1770,7 +1770,7 @@
     "source_type": "official_website",
     "url": "https://www.cve.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.cve.org/"
@@ -1782,7 +1782,7 @@
     "source_type": "repository",
     "url": "https://github.com/CVEProject/cve-schema",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/CVEProject/cve-schema"
@@ -1794,7 +1794,7 @@
     "source_type": "documentation",
     "url": "https://www.cve.org/ResourcesSupport/AllResources/CNAs",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.cve.org/ResourcesSupport/AllResources/CNAs"
@@ -1806,7 +1806,7 @@
     "source_type": "official_website",
     "url": "https://nvd.nist.gov/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://nvd.nist.gov/"
@@ -1818,7 +1818,7 @@
     "source_type": "documentation",
     "url": "https://nvd.nist.gov/developers",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://nvd.nist.gov/developers"
@@ -1830,7 +1830,7 @@
     "source_type": "official_website",
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
@@ -1842,7 +1842,7 @@
     "source_type": "repository",
     "url": "https://github.com/cisagov/kev-data",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/cisagov/kev-data"
@@ -1854,7 +1854,7 @@
     "source_type": "documentation",
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
@@ -1866,7 +1866,7 @@
     "source_type": "official_website",
     "url": "https://www.sans.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.sans.org/"
@@ -1878,7 +1878,7 @@
     "source_type": "documentation",
     "url": "https://www.sans.org/white-papers/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.sans.org/white-papers"
@@ -1890,7 +1890,7 @@
     "source_type": "official_website",
     "url": "https://secarsenal.org/",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://secarsenal.org/"
@@ -1902,9 +1902,9 @@
     "source_type": "official_website",
     "url": "https://github.com/topics/cybersecurity",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 429,
+    "last_check_status": "restricted_or_rate_limited",
     "final_url": "https://github.com/topics/cybersecurity"
   },
   {
@@ -1914,9 +1914,9 @@
     "source_type": "official_website",
     "url": "https://github.com/topics/security-tools",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 429,
+    "last_check_status": "restricted_or_rate_limited",
     "final_url": "https://github.com/topics/security-tools"
   },
   {
@@ -1926,9 +1926,9 @@
     "source_type": "official_website",
     "url": "https://github.com/topics/digital-forensics",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 429,
+    "last_check_status": "restricted_or_rate_limited",
     "final_url": "https://github.com/topics/digital-forensics"
   },
   {
@@ -1938,9 +1938,9 @@
     "source_type": "official_website",
     "url": "https://github.com/topics/malware-analysis",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 429,
+    "last_check_status": "restricted_or_rate_limited",
     "final_url": "https://github.com/topics/malware-analysis"
   },
   {
@@ -1950,9 +1950,9 @@
     "source_type": "official_website",
     "url": "https://github.com/topics/network-security",
     "verification_status": "pending_live_check",
-    "last_checked_at": "2026-11-18T21:56:46Z",
-    "last_http_status": 200,
-    "last_check_status": "ok",
+    "last_checked_at": "2026-11-23T13:20:17Z",
+    "last_http_status": 429,
+    "last_check_status": "restricted_or_rate_limited",
     "final_url": "https://github.com/topics/network-security"
   },
   {
@@ -1962,7 +1962,7 @@
     "source_type": "official_website",
     "url": "https://github.com/prowler-cloud/prowler",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/prowler-cloud/prowler"
@@ -1974,7 +1974,7 @@
     "source_type": "repository",
     "url": "https://github.com/prowler-cloud/prowler",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/prowler-cloud/prowler"
@@ -1986,7 +1986,7 @@
     "source_type": "official_website",
     "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
@@ -1998,7 +1998,7 @@
     "source_type": "repository",
     "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
@@ -2010,7 +2010,7 @@
     "source_type": "official_website",
     "url": "https://github.com/kismetwireless/kismet",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/kismetwireless/kismet"
@@ -2022,7 +2022,7 @@
     "source_type": "repository",
     "url": "https://github.com/kismetwireless/kismet",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/kismetwireless/kismet"
@@ -2034,7 +2034,7 @@
     "source_type": "official_website",
     "url": "https://osquery.io/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://osquery.io/"
@@ -2046,7 +2046,7 @@
     "source_type": "repository",
     "url": "https://github.com/osquery/osquery",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/osquery/osquery"
@@ -2058,7 +2058,7 @@
     "source_type": "official_website",
     "url": "https://wazuh.com/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://wazuh.com/"
@@ -2070,7 +2070,7 @@
     "source_type": "repository",
     "url": "https://github.com/wazuh/wazuh",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/wazuh/wazuh"
@@ -2082,7 +2082,7 @@
     "source_type": "official_website",
     "url": "https://shuffler.io/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://shuffler.io/"
@@ -2094,7 +2094,7 @@
     "source_type": "repository",
     "url": "https://github.com/Shuffle/Shuffle",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/Shuffle/Shuffle"
@@ -2106,7 +2106,7 @@
     "source_type": "official_website",
     "url": "https://garak.ai/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://garak.ai/"
@@ -2118,7 +2118,7 @@
     "source_type": "repository",
     "url": "https://github.com/NVIDIA/garak",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/NVIDIA/garak"
@@ -2130,7 +2130,7 @@
     "source_type": "official_website",
     "url": "https://www.pgaudit.org/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.pgaudit.org/"
@@ -2142,7 +2142,7 @@
     "source_type": "repository",
     "url": "https://github.com/pgaudit/pgaudit",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/pgaudit/pgaudit"
@@ -2154,7 +2154,7 @@
     "source_type": "official_website",
     "url": "https://trivy.dev/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://trivy.dev/"
@@ -2166,7 +2166,7 @@
     "source_type": "repository",
     "url": "https://github.com/aquasecurity/trivy",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/aquasecurity/trivy"
@@ -2178,7 +2178,7 @@
     "source_type": "official_website",
     "url": "https://www.keycloak.org/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://www.keycloak.org/"
@@ -2190,7 +2190,7 @@
     "source_type": "repository",
     "url": "https://github.com/keycloak/keycloak",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/keycloak/keycloak"
@@ -2202,7 +2202,7 @@
     "source_type": "official_website",
     "url": "https://securityscorecards.dev/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://securityscorecards.dev/"
@@ -2214,7 +2214,7 @@
     "source_type": "repository",
     "url": "https://github.com/ossf/scorecard",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/ossf/scorecard"
@@ -2226,7 +2226,7 @@
     "source_type": "official_website",
     "url": "https://github.com/OWASP/crAPI",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/OWASP/crAPI"
@@ -2238,7 +2238,7 @@
     "source_type": "repository",
     "url": "https://github.com/OWASP/crAPI",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/OWASP/crAPI"
@@ -2250,7 +2250,7 @@
     "source_type": "official_website",
     "url": "https://thehive-project.org/",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://strangebee.com/"
@@ -2262,7 +2262,7 @@
     "source_type": "repository",
     "url": "https://github.com/TheHive-Project/TheHive",
     "verification_status": "pending",
-    "last_checked_at": "2026-11-18T21:56:46Z",
+    "last_checked_at": "2026-11-23T13:20:17Z",
     "last_http_status": 200,
     "last_check_status": "ok",
     "final_url": "https://github.com/TheHive-Project/TheHive"
