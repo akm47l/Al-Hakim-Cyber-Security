@@ -212,11 +212,11 @@
     "upstream_metadata": {
       "latest_release": "3.4.0-20261102",
       "latest_tag": "3.4.0-20261102",
-      "last_repository_update": "2026-11-30T12:36:32Z",
+      "last_repository_update": "2026-12-07T02:35:53Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/Security-Onion-Solutions/securityonion"
     },
     "verification": {
@@ -328,11 +328,11 @@
     "upstream_metadata": {
       "latest_release": "wireshark-4.4.9",
       "latest_tag": "wireshark-4.4.9",
-      "last_repository_update": "2026-11-30T13:02:40Z",
+      "last_repository_update": "2026-12-07T12:17:05Z",
       "archived": false,
       "spdx_license": "GPL-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/wireshark/wireshark"
     },
     "verification": {
@@ -387,11 +387,11 @@
     "upstream_metadata": {
       "latest_release": "v7.992",
       "latest_tag": "v7.992",
-      "last_repository_update": "2026-11-30T08:12:45Z",
+      "last_repository_update": "2026-12-07T11:57:37Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/nmap/nmap"
     },
     "verification": {
@@ -444,13 +444,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "v9.0.1",
-      "latest_tag": "v9.0.1",
-      "last_repository_update": "2026-11-30T07:18:27Z",
+      "latest_release": "v9.0.2",
+      "latest_tag": "v9.0.2",
+      "last_repository_update": "2026-12-07T09:18:07Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/zeek/zeek"
     },
     "verification": {
@@ -505,11 +505,11 @@
     "upstream_metadata": {
       "latest_release": "8.0.8",
       "latest_tag": "suricata-8.0.8",
-      "last_repository_update": "2026-11-30T11:56:03Z",
+      "last_repository_update": "2026-12-07T11:39:27Z",
       "archived": false,
       "spdx_license": "GPL-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/OISF/suricata"
     },
     "verification": {
@@ -564,11 +564,11 @@
     "upstream_metadata": {
       "latest_release": "v2.17.1",
       "latest_tag": "v2.17.1",
-      "last_repository_update": "2026-11-30T07:23:34Z",
+      "last_repository_update": "2026-12-07T11:49:25Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/zaproxy/zaproxy"
     },
     "verification": {
@@ -674,11 +674,11 @@
     "upstream_metadata": {
       "latest_release": "Nikto 2.6.1",
       "latest_tag": "2.6.1",
-      "last_repository_update": "2026-11-29T17:05:41Z",
+      "last_repository_update": "2026-12-07T11:35:10Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/sullo/nikto"
     },
     "verification": {
@@ -733,11 +733,11 @@
     "upstream_metadata": {
       "latest_release": "v3.11.1",
       "latest_tag": "v3.11.1",
-      "last_repository_update": "2026-11-30T13:58:13Z",
+      "last_repository_update": "2026-12-07T13:21:02Z",
       "archived": false,
       "spdx_license": "MIT",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/projectdiscovery/nuclei"
     },
     "verification": {
@@ -839,11 +839,11 @@
     "upstream_metadata": {
       "latest_release": "v4.11.7",
       "latest_tag": "v4.11.7",
-      "last_repository_update": "2026-11-30T13:22:17Z",
+      "last_repository_update": "2026-12-07T09:58:00Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/rapid7/metasploit-framework"
     },
     "verification": {
@@ -896,13 +896,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "v23.52.14",
-      "latest_tag": "v23.52.14",
-      "last_repository_update": "2026-11-30T10:44:08Z",
+      "latest_release": "v23.53.1",
+      "latest_tag": "v23.53.1",
+      "last_repository_update": "2026-12-07T10:11:38Z",
       "archived": false,
       "spdx_license": "GPL-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/greenbone/openvas-scanner"
     },
     "verification": {
@@ -1168,11 +1168,11 @@
     "upstream_metadata": {
       "latest_release": "v4.0",
       "latest_tag": "v4.0",
-      "last_repository_update": "2026-11-30T14:00:59Z",
+      "last_repository_update": "2026-12-07T13:18:08Z",
       "archived": false,
       "spdx_license": "MIT",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/smicallef/spiderfoot"
     },
     "verification": {
@@ -1222,11 +1222,11 @@
     "upstream_metadata": {
       "latest_release": "4.11.1",
       "latest_tag": "4.11.1",
-      "last_repository_update": "2026-11-30T12:26:39Z",
+      "last_repository_update": "2026-12-07T09:03:12Z",
       "archived": false,
       "spdx_license": "GPL-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/laramies/theHarvester"
     },
     "verification": {
@@ -1276,11 +1276,11 @@
     "upstream_metadata": {
       "latest_release": "v5.1.3",
       "latest_tag": "v5.1.3",
-      "last_repository_update": "2026-11-30T12:45:40Z",
+      "last_repository_update": "2026-12-07T08:45:11Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/owasp-amass/amass"
     },
     "verification": {
@@ -1330,11 +1330,11 @@
     "upstream_metadata": {
       "latest_release": "غير متوفر",
       "latest_tag": "غير متوفر",
-      "last_repository_update": "2026-11-30T13:49:48Z",
+      "last_repository_update": "2026-12-07T10:00:56Z",
       "archived": false,
       "spdx_license": "MIT",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/lockfale/OSINT-Framework"
     },
     "verification": {
@@ -1389,11 +1389,11 @@
     "upstream_metadata": {
       "latest_release": "Autopsy 4.23.1",
       "latest_tag": "autopsy-4.23.1",
-      "last_repository_update": "2026-11-30T09:41:11Z",
+      "last_repository_update": "2026-12-07T06:45:20Z",
       "archived": false,
       "spdx_license": "غير متوفر",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/sleuthkit/autopsy"
     },
     "verification": {
@@ -1448,11 +1448,11 @@
     "upstream_metadata": {
       "latest_release": "Volatility 3 2.28.2",
       "latest_tag": "v2.28.2",
-      "last_repository_update": "2026-11-30T07:24:56Z",
+      "last_repository_update": "2026-12-07T12:19:03Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/volatilityfoundation/volatility3"
     },
     "verification": {
@@ -1507,11 +1507,11 @@
     "upstream_metadata": {
       "latest_release": "Sleuth Kit 4.15.0",
       "latest_tag": "sleuthkit-4.15.0",
-      "last_repository_update": "2026-11-30T04:25:57Z",
+      "last_repository_update": "2026-12-07T12:19:09Z",
       "archived": false,
       "spdx_license": "غير متوفر",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/sleuthkit/sleuthkit"
     },
     "verification": {
@@ -1566,11 +1566,11 @@
     "upstream_metadata": {
       "latest_release": "Release 0.77.4",
       "latest_tag": "v0.77.4",
-      "last_repository_update": "2026-11-30T12:30:13Z",
+      "last_repository_update": "2026-12-07T12:20:04Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/Velocidex/velociraptor"
     },
     "verification": {
@@ -1626,11 +1626,11 @@
     "upstream_metadata": {
       "latest_release": "YARA v4.6.0",
       "latest_tag": "v4.6.0",
-      "last_repository_update": "2026-11-30T12:27:02Z",
+      "last_repository_update": "2026-12-06T22:55:41Z",
       "archived": false,
       "spdx_license": "BSD-3-Clause",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/VirusTotal/yara"
     },
     "verification": {
@@ -1685,11 +1685,11 @@
     "upstream_metadata": {
       "latest_release": "Ghidra 12.2",
       "latest_tag": "Ghidra_12.2_build",
-      "last_repository_update": "2026-11-30T13:58:00Z",
+      "last_repository_update": "2026-12-07T13:49:29Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/NationalSecurityAgency/ghidra"
     },
     "verification": {
@@ -1744,11 +1744,11 @@
     "upstream_metadata": {
       "latest_release": "غير متوفر",
       "latest_tag": "غير متوفر",
-      "last_repository_update": "2026-11-30T11:34:04Z",
+      "last_repository_update": "2026-12-07T12:17:48Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/kevoreilly/CAPEv2"
     },
     "verification": {
@@ -1803,11 +1803,11 @@
     "upstream_metadata": {
       "latest_release": "2.0.6 release",
       "latest_tag": "2.0.6",
-      "last_repository_update": "2026-11-28T08:36:35Z",
+      "last_repository_update": "2026-12-06T03:22:03Z",
       "archived": true,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/cuckoosandbox/cuckoo"
     },
     "verification": {
@@ -1912,13 +1912,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "OpenSSL 4.1.0",
-      "latest_tag": "openssl-4.1.0",
-      "last_repository_update": "2026-11-30T13:08:43Z",
+      "latest_release": "OpenSSL 4.1.1",
+      "latest_tag": "openssl-4.1.1",
+      "last_repository_update": "2026-12-07T13:54:47Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/openssl/openssl"
     },
     "verification": {
@@ -1973,11 +1973,11 @@
     "upstream_metadata": {
       "latest_release": "post-nuke-of-trailing-ws",
       "latest_tag": "post-nuke-of-trailing-ws",
-      "last_repository_update": "2026-11-30T05:06:06Z",
+      "last_repository_update": "2026-12-07T03:35:11Z",
       "archived": false,
       "spdx_license": "GPL-3.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/gpg/gnupg"
     },
     "verification": {
@@ -2032,11 +2032,11 @@
     "upstream_metadata": {
       "latest_release": "VeraCrypt 1.26.31",
       "latest_tag": "VeraCrypt_1.26.31",
-      "last_repository_update": "2026-11-30T12:27:47Z",
+      "last_repository_update": "2026-12-07T12:20:36Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/veracrypt/VeraCrypt"
     },
     "verification": {
@@ -2091,11 +2091,11 @@
     "upstream_metadata": {
       "latest_release": "Release 2.8.0",
       "latest_tag": "2.8.0",
-      "last_repository_update": "2026-11-30T13:49:21Z",
+      "last_repository_update": "2026-12-07T13:54:24Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/keepassxreboot/keepassxc"
     },
     "verification": {
@@ -2151,11 +2151,11 @@
     "upstream_metadata": {
       "latest_release": "Lynis 3.1.7",
       "latest_tag": "3.1.7",
-      "last_repository_update": "2026-11-30T07:26:35Z",
+      "last_repository_update": "2026-12-07T11:58:56Z",
       "archived": false,
       "spdx_license": "GPL-3.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/CISOfy/lynis"
     },
     "verification": {
@@ -2210,11 +2210,11 @@
     "upstream_metadata": {
       "latest_release": "ATT&CK version 20.1",
       "latest_tag": "v20.1",
-      "last_repository_update": "2026-11-30T12:33:16Z",
+      "last_repository_update": "2026-12-06T18:48:44Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/mitre-attack/attack-stix-data"
     },
     "verification": {
@@ -2310,11 +2310,11 @@
     "upstream_metadata": {
       "latest_release": "CVE Record Format version 5.2.0",
       "latest_tag": "v5.2.0",
-      "last_repository_update": "2026-11-25T12:05:31Z",
+      "last_repository_update": "2026-12-05T22:39:23Z",
       "archived": false,
       "spdx_license": "CC0-1.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/CVEProject/cve-schema"
     },
     "verification": {
@@ -2413,11 +2413,11 @@
     "upstream_metadata": {
       "latest_release": "غير متوفر",
       "latest_tag": "غير متوفر",
-      "last_repository_update": "2026-11-30T00:50:20Z",
+      "last_repository_update": "2026-12-02T17:09:15Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/cisagov/kev-data"
     },
     "verification": {
@@ -2752,13 +2752,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "Prowler 5.53.0",
-      "latest_tag": "5.53.0",
-      "last_repository_update": "2026-11-30T13:01:12Z",
+      "latest_release": "Prowler 5.54.0",
+      "latest_tag": "5.54.0",
+      "last_repository_update": "2026-12-07T13:07:42Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/prowler-cloud/prowler"
     },
     "verification": {
@@ -2801,13 +2801,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "v4.6.9",
-      "latest_tag": "v4.6.9",
-      "last_repository_update": "2026-11-30T12:27:55Z",
+      "latest_release": "v4.7.1",
+      "latest_tag": "v4.7.1",
+      "last_repository_update": "2026-12-07T13:34:33Z",
       "archived": false,
       "spdx_license": "GPL-3.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
     },
     "verification": {
@@ -2852,11 +2852,11 @@
     "upstream_metadata": {
       "latest_release": "kismet-old-2009-05-R1",
       "latest_tag": "kismet-old-2009-05-R1",
-      "last_repository_update": "2026-11-29T16:52:52Z",
+      "last_repository_update": "2026-12-06T20:47:17Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/kismetwireless/kismet"
     },
     "verification": {
@@ -2901,11 +2901,11 @@
     "upstream_metadata": {
       "latest_release": "5.24.1",
       "latest_tag": "5.24.1",
-      "last_repository_update": "2026-11-30T09:17:12Z",
+      "last_repository_update": "2026-12-07T12:18:57Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/osquery/osquery"
     },
     "verification": {
@@ -2951,11 +2951,11 @@
     "upstream_metadata": {
       "latest_release": "Wazuh v4.14.11",
       "latest_tag": "v4.14.11",
-      "last_repository_update": "2026-11-30T13:44:03Z",
+      "last_repository_update": "2026-12-07T13:29:50Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/wazuh/wazuh"
     },
     "verification": {
@@ -3000,11 +3000,11 @@
     "upstream_metadata": {
       "latest_release": "v2.3.0",
       "latest_tag": "v2.3.0",
-      "last_repository_update": "2026-11-29T05:00:52Z",
+      "last_repository_update": "2026-12-07T08:41:34Z",
       "archived": false,
       "spdx_license": "AGPL-3.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/Shuffle/Shuffle"
     },
     "verification": {
@@ -3047,13 +3047,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "v0.17.1",
-      "latest_tag": "v0.17.1",
-      "last_repository_update": "2026-11-30T13:58:12Z",
+      "latest_release": "v0.18.0",
+      "latest_tag": "v0.18.0",
+      "last_repository_update": "2026-12-07T13:46:55Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/NVIDIA/garak"
     },
     "verification": {
@@ -3098,11 +3098,11 @@
     "upstream_metadata": {
       "latest_release": "pgAudit 19.0 (PostgreSQL 19)",
       "latest_tag": "19.0",
-      "last_repository_update": "2026-11-30T10:49:13Z",
+      "last_repository_update": "2026-12-03T19:41:35Z",
       "archived": false,
       "spdx_license": "NOASSERTION",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/pgaudit/pgaudit"
     },
     "verification": {
@@ -3146,13 +3146,13 @@
     "authorized_uses": "يُستخدم فقط على أنظمة أو بيانات تملكها أو لديك تصريح صريح لاختبارها؛ ولا تُجرى عمليات على أهداف خارجية تلقائياً.",
     "alternatives": "غير متوفر — بانتظار التحقق",
     "upstream_metadata": {
-      "latest_release": "v0.76.2",
-      "latest_tag": "v0.76.2",
-      "last_repository_update": "2026-11-30T13:22:33Z",
+      "latest_release": "v0.77.0",
+      "latest_tag": "v0.77.0",
+      "last_repository_update": "2026-12-07T13:31:57Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/aquasecurity/trivy"
     },
     "verification": {
@@ -3197,11 +3197,11 @@
     "upstream_metadata": {
       "latest_release": "26.8.2",
       "latest_tag": "26.8.2",
-      "last_repository_update": "2026-11-30T13:57:39Z",
+      "last_repository_update": "2026-12-07T13:45:18Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/keycloak/keycloak"
     },
     "verification": {
@@ -3246,11 +3246,11 @@
     "upstream_metadata": {
       "latest_release": "v5.7.0",
       "latest_tag": "v5.7.0",
-      "last_repository_update": "2026-11-29T21:42:33Z",
+      "last_repository_update": "2026-12-07T09:06:52Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/ossf/scorecard"
     },
     "verification": {
@@ -3295,11 +3295,11 @@
     "upstream_metadata": {
       "latest_release": "Release 1.1.6",
       "latest_tag": "v1.1.6",
-      "last_repository_update": "2026-11-30T11:59:44Z",
+      "last_repository_update": "2026-12-07T02:12:56Z",
       "archived": false,
       "spdx_license": "Apache-2.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/OWASP/crAPI"
     },
     "verification": {
@@ -3345,11 +3345,11 @@
     "upstream_metadata": {
       "latest_release": "4.1.24",
       "latest_tag": "4.1.24",
-      "last_repository_update": "2026-11-28T06:28:09Z",
+      "last_repository_update": "2026-12-07T02:54:12Z",
       "archived": true,
       "spdx_license": "AGPL-3.0",
       "metadata_status": "ok",
-      "metadata_checked_at": "2026-11-30T14:04:43Z",
+      "metadata_checked_at": "2026-12-07T13:54:42Z",
       "repository_url": "https://github.com/TheHive-Project/TheHive"
     },
     "verification": {
